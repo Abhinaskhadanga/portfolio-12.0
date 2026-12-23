@@ -1,0 +1,7 @@
+{
+ "name":"portfolio-inbox",
+ "main":"intake.mjs",
+ "compatibility_date":"2026-05-15",
+ "vars":{"PORTFOLIO_ORIGIN":"https://replace.example"},
+ "d1_databases":[{"binding":"INBOX","database_name":"portfolio-inbox","database_id":"00000000-0000-4000-8000-000000000001"}]
+}

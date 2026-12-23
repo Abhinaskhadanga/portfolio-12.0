@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+  /><title>Portfolio offline</title
+  ><link rel="stylesheet" href="/fonts/type.css" />
+  <script defer src="/offline.js"></script>
+  <style>
+    body {
+      background: #050505;
+      color: #f5f5f0;
+      font: clamp(1rem, 0.95rem + 0.25vw, 1.15rem)/1.6 var(--font-sans);
+      max-width: 680px;
+      margin: 40px auto;
+      padding: max(20px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right))
+        max(20px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
+      overflow-wrap: anywhere;
+      overflow-x: hidden;
+    }
+    a {
+      display: inline-flex;
+      align-items: center;
+      min-width: 44px;
+      min-height: 44px;
+      color: #f4cb83;
+    }
+    img {
+      width: 140px;
+      border-radius: 8px;
+    }
+    h1,
+    h2 {
+      font-family: var(--heading);
+      line-height: 1.2;
+    }
+  </style>
+  <h1>Abhinas Khadanga</h1>
+  <p>Offline portfolio snapshot — live services require a connection.</p>
+  <img src="/portrait.webp" alt="Portrait" />
+  <p id="bio">
+    Computer Science & Engineering graduate. Full-stack development, SAP ABAP Cloud, DevOps and data
+    analytics.
+  </p>
+  <p id="work">Projects: OPMES, ResQNet, Face Recognition Attendance System.</p>
+  <p id="roles">Experience: DRDO ITR computer vision internship and IBM SkillBuild data analytics.</p>
+  <p>
+    <a href="/Abhinas_Resume.pdf">Résumé</a> ·
+    <a download="contact.vcf" id="card" href="/abhinas.vcf">Save contact</a> ·
+    <a id="email" href="mailto:abhinaskhadanga@gmail.com">Email</a>
+  </p>
+  <h2>Offline credential documents</h2>
+  <ul>
+    <li><a href="/credentials/abap-cloud.pdf">ABAP Cloud</a></li>
+    <li><a href="/credentials/fiori.pdf">SAP Fiori</a></li>
+    <li><a href="/credentials/integration.pdf">Business Process Integration</a></li>
+    <li><a href="/credentials/btp.pdf">SAP BTP</a></li>
+    <li><a href="/credentials/rap.pdf">RAP</a></li>
+    <li><a href="/credentials/models.pdf">Building Data Models</a></li>
+    <li><a href="/credentials/basic.pdf">Basic ABAP</a></li>
+    <li><a href="/credentials/deep.pdf">Deepening ABAP</a></li>
+  </ul>
+  <p><a href="/">Retry online portfolio</a></p>
+</html>

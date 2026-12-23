@@ -1,0 +1,328 @@
+.root {
+  position: fixed;
+  right: max(18px, env(safe-area-inset-right));
+  bottom: max(18px, env(safe-area-inset-bottom));
+  z-index: 50;
+  color: var(--p-fg);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.root .launcher {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 48px;
+  background: var(--p-accent);
+  color: var(--p-bg);
+  border-radius: 99px;
+  padding: 12px 20px;
+  font-weight: 700;
+  box-shadow: var(--p-chat-shadow);
+}
+.panel {
+  position: absolute;
+  right: 0;
+  bottom: 64px;
+  width: min(420px, calc(100vw - 36px));
+  height: min(620px, calc(100vh - 110px));
+  height: min(620px, calc(100dvh - 110px));
+  display: flex;
+  flex-direction: column;
+  background: var(--p-navigation-surface);
+  border: 1px solid var(--p-contact-border);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--p-chat-shadow);
+  animation: appear 0.25s ease-out;
+}
+.root .header {
+  position: static;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px;
+  background: var(--p-navigation-surface);
+  border-bottom: 1px solid var(--p-line);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  flex-shrink: 0;
+  min-height: 72px;
+}
+.header > div {
+  flex: 1;
+  min-width: 0;
+}
+.header strong {
+  color: var(--p-accent);
+  font-size: 17px;
+}
+.header small {
+  display: block;
+  color: var(--p-muted);
+  font-size: 11px;
+}
+.root .icon,
+.root .suggestion,
+.root .copy {
+  background: var(--p-chat-bot);
+  color: var(--p-fg);
+  border: 1px solid var(--p-line);
+  border-radius: 6px;
+  box-shadow: none;
+}
+.root .icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  padding: 8px;
+}
+.root button:hover {
+  border-color: var(--p-accent);
+}
+.history {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.bot,
+.user {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 0;
+  max-width: 95%;
+  background: var(--p-chat-bot);
+  align-self: flex-start;
+  color: var(--p-fg);
+}
+.user {
+  background: var(--p-chat-user);
+  align-self: flex-end;
+}
+.bot a,
+.shortcuts a {
+  color: var(--p-accent);
+  text-decoration: underline;
+}
+.suggestions {
+  display: grid;
+  gap: 7px;
+}
+.root .suggestion {
+  height: auto;
+  min-height: 40px;
+  justify-content: flex-start;
+  white-space: normal;
+  text-align: left;
+  font-weight: 400;
+  padding: 8px 12px;
+}
+.root .copy {
+  display: flex;
+  font-size: 11px;
+  margin-top: 8px;
+  height: 32px;
+  padding: 6px 8px;
+}
+.shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 8px 14px;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+.form {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  border-top: 1px solid var(--p-line);
+  flex-shrink: 0;
+}
+.form input {
+  min-width: 0;
+  flex: 1;
+  background: var(--p-bg);
+  color: var(--p-fg);
+  border: 1px solid var(--p-muted);
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 16px;
+}
+.root .submit {
+  background: var(--p-accent);
+  color: var(--p-bg);
+  height: 44px;
+  width: 44px;
+  padding: 10px;
+  flex-shrink: 0;
+}
+.notice {
+  padding: 0 14px 12px;
+  color: var(--p-muted);
+  font-size: 11px;
+  flex-shrink: 0;
+}
+.error {
+  color: var(--p-chat-error);
+  margin: 0;
+}
+.typing {
+  animation: pulse 1s infinite alternate;
+}
+.root :focus-visible {
+  outline: 2px solid var(--p-accent);
+  outline-offset: 3px;
+}
+.offline {
+  display: block;
+  color: var(--p-accent);
+  font-size: 11px;
+  margin-bottom: 8px;
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes pulse {
+  to {
+    opacity: 0.45;
+  }
+}
+@media (max-width: 600px) {
+  .panel {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    border-radius: 0;
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .root .launcher {
+    padding: 12px;
+    width: 48px;
+    justify-content: center;
+  }
+  .launcher span {
+    display: none;
+  }
+  .root .icon {
+    width: 44px;
+    height: 44px;
+  }
+  .shortcuts a {
+    min-height: 32px;
+    display: inline-flex;
+    align-items: center;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .root * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+.root .launcher {
+  font-size: 0.88rem;
+  box-shadow: 0 4px 28px #0004;
+  transition:
+    filter 0.2s,
+    transform 0.2s;
+}
+.launcher:hover {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+}
+.launcher svg {
+  width: 19px;
+}
+.root .icon,
+.root .submit,
+.root .copy {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+.root .submit,
+.root .panel {
+  border-radius: 16px;
+}
+.root .submit {
+  border-radius: 9px;
+}
+.root .icon[aria-pressed="true"] {
+  color: var(--p-accent);
+}
+.header small,
+.root .copy,
+.notice,
+.offline {
+  font-size: 0.75rem;
+}
+.history,
+.form input {
+  font-size: 1rem;
+}
+.root .suggestion {
+  display: block;
+}
+.root .shortcuts a {
+  font-size: 0.875rem;
+}
+@media (max-width: 600px) {
+  .root {
+    right: max(10px, env(safe-area-inset-right));
+    bottom: max(10px, env(safe-area-inset-bottom));
+  }
+  .panel {
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+    overflow-y: auto;
+  }
+  .shortcuts {
+    padding: 0 10px;
+    justify-content: space-between;
+    gap: 0.3rem;
+  }
+  .root .shortcuts a {
+    display: inline-flex;
+    font-size: 0.82rem;
+  }
+  .root .launcher {
+    width: 44px;
+    height: 44px;
+  }
+  .header strong {
+    font-size: 1rem;
+  }
+  .history {
+    min-height: 7rem;
+  }
+}
+@media (max-height: 450px) {
+  .panel {
+    overflow: auto;
+  }
+  .history {
+    flex: 0 0 9rem;
+  }
+  .notice {
+    padding-top: 0.5rem;
+  }
+}

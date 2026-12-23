@@ -1,0 +1,389 @@
+{
+  "profile": {
+    "name": "Abhinas Khadanga",
+    "role": "Software Engineer • Full-Stack Developer • DevOps & SAP ABAP Cloud",
+    "location": "Bhanjanagar, Odisha, India",
+    "email": "abhinaskhadanga@gmail.com",
+    "github": "https://github.com/Abhinaskhadanga",
+    "linkedin": "https://www.linkedin.com/in/abhinas2004",
+    "resume": "/Abhinas_Resume.pdf",
+    "bio": "Computer Science engineering graduate with hands-on experience in SAP ABAP Cloud, full-stack development, data analytics, and DevOps. I build project monitoring, emergency response, and computer vision applications, with interests in software engineering, cloud, and product-focused technology.",
+    "avatar": "/portrait.webp",
+    "phone": "",
+    "tagline": "Software engineer. Full-stack developer.\nBuilding with cloud, data and enterprise technology.",
+    "about": "I am based in Bhanjanagar, Odisha, India. My engineering interests span secure full-stack applications, enterprise SAP development, infrastructure automation and data-driven solutions. My academic projects include OPMES, ResQNet and facial recognition attendance. Through internships at DRDO ITR and IBM SkillBuild, I gained practical exposure to computer vision and analytics.\n\nI am interested in software engineering, cloud, DevOps and product-focused roles. Languages: English, Hindi and Odia.",
+    "contact": "Open to conversations about software engineering, DevOps, SAP and product-focused technology."
+  },
+  "projects": [
+    {
+      "id": "layout",
+      "title": "Online Project Monitoring and Evaluation System (OPMES)",
+      "type": "Full-Stack · Project Management",
+      "description": "Developed a full-stack platform for monitoring project activities, with JWT authentication, role-based authorization, REST APIs, and MySQL integration through JPA and Hibernate.",
+      "tags": [
+        "Spring Boot",
+        "React.js",
+        "MySQL",
+        "JWT",
+        "REST APIs"
+      ],
+      "github": "https://github.com/Abhinaskhadanga/opmes-projex",
+      "demo": "",
+      "goal": "Centralize academic project monitoring and evaluation.",
+      "architecture": "React interface REST APIs Spring Boot services MySQL via JPA/Hibernate.",
+      "features": [
+        "Role-based access for students, supervisors, evaluators and administrators.",
+        "JWT authentication and secure API access.",
+        "Project and milestone tracking with evaluation workflows.",
+        "Testing, debugging and database integration."
+      ],
+      "focus": "Secure application design and separation of frontend and backend responsibilities.",
+      "steps": [
+        {
+          "title": "React UI",
+          "detail": "A student or evaluator uses the role-specific interface."
+        },
+        {
+          "title": "REST / JWT",
+          "detail": "Authenticated API requests pass through the authorization layer."
+        },
+        {
+          "title": "Spring Boot",
+          "detail": "Application services coordinate project and milestone workflows."
+        },
+        {
+          "title": "MySQL",
+          "detail": "JPA and Hibernate connect the application to persistent data."
+        }
+      ]
+    },
+    {
+      "id": "radio",
+      "title": "ResQNet – Emergency Response Network",
+      "type": "IoT · Emergency Response",
+      "description": "Built a real-time emergency response platform for alerts and incident monitoring, integrating IoT sensors, GPS, cloud services, and dashboards for emergency data.",
+      "tags": [
+        "React.js",
+        "Node.js",
+        "Firebase",
+        "IoT"
+      ],
+      "github": "",
+      "demo": "",
+      "goal": "Support emergency alert generation and incident monitoring.",
+      "architecture": "IoT sensors and GPS cloud services / Firebase React dashboard.",
+      "features": [
+        "Emergency alerts and incident monitoring.",
+        "Integration of sensor and location data.",
+        "Dashboard for tracking emergency information.",
+        "Collaborative design, implementation and testing."
+      ],
+      "focus": "Connecting real-time information to a usable interface.",
+      "steps": [
+        {
+          "title": "IoT / GPS",
+          "detail": "Sensors and location data provide incident inputs."
+        },
+        {
+          "title": "Firebase",
+          "detail": "Cloud services coordinate event information."
+        },
+        {
+          "title": "Alert dashboard",
+          "detail": "The interface presents emergency data for monitoring."
+        }
+      ]
+    },
+    {
+      "id": "scan",
+      "title": "Face Recognition Attendance System",
+      "type": "Computer Vision · Automation",
+      "description": "Developed an automated attendance system using facial recognition, image preprocessing, and identity verification to streamline attendance tracking.",
+      "tags": [
+        "Python",
+        "OpenCV"
+      ],
+      "github": "",
+      "demo": "",
+      "goal": "Automate attendance tracking through identity verification.",
+      "architecture": "Camera input image preprocessing facial recognition attendance records.",
+      "features": [
+        "Image capture and preprocessing.",
+        "Facial recognition and identity verification.",
+        "Automated attendance tracking."
+      ],
+      "focus": "Applying computer vision to a practical automation problem.",
+      "steps": [
+        {
+          "title": "Camera",
+          "detail": "Capture an image for identity recognition."
+        },
+        {
+          "title": "OpenCV",
+          "detail": "Preprocess the image for recognition."
+        },
+        {
+          "title": "Identity check",
+          "detail": "Compare facial information against known identities."
+        },
+        {
+          "title": "Attendance",
+          "detail": "Record the attendance outcome."
+        }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Computer Vision Intern",
+      "company": "DRDO – Integrated Test Range (ITR), Chandipur",
+      "date": "Jun 2025 – Jul 2025",
+      "description": "Developed real-time object detection using YOLOv4 and OpenCV. Worked on image processing, model optimization, performance analysis, testing, validation, and technical documentation."
+    },
+    {
+      "role": "Data Analytics Intern",
+      "company": "IBM SkillBuild",
+      "date": "2024",
+      "description": "Performed data cleaning, analysis, and visualization using Python; created Power BI dashboards and reports to support data-driven insights."
+    }
+  ],
+  "education": [
+    {
+      "level": "GRADUATION",
+      "degree": "B.Tech — Computer Science and Engineering",
+      "school": "Government College of Engineering, Keonjhar",
+      "years": "2022–2026",
+      "resultLabel": "Cumulative GPA",
+      "result": "CGPA: 7.96/10"
+    },
+    {
+      "level": "HIGHER SECONDARY",
+      "degree": "Class XII — Science",
+      "school": "Gyana Vikash Higher Secondary School, Chatrapur",
+      "years": "2020–2022",
+      "resultLabel": "Percentage",
+      "result": "83.1%"
+    },
+    {
+      "level": "SECONDARY",
+      "degree": "Class X",
+      "school": "Saraswati Sishu Vidya Mandir, Bhanjanagar",
+      "years": "2019–2020",
+      "resultLabel": "Percentage",
+      "result": "78.6%"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming & Query Languages",
+      "items": [
+        "Python",
+        "SQL",
+        "Java",
+        "JavaScript",
+        "C++"
+      ]
+    },
+    {
+      "category": "Frontend",
+      "items": [
+        "React.js",
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "SAP Fiori"
+      ]
+    },
+    {
+      "category": "Backend & APIs",
+      "items": [
+        "Spring Boot",
+        "REST APIs",
+        "JWT",
+        "SAP ABAP Cloud"
+      ]
+    },
+    {
+      "category": "DevOps & Cloud",
+      "items": [
+        "Linux",
+        "Bash / Shell",
+        "AWS",
+        "Git",
+        "GitHub",
+        "Ansible",
+        "Terraform",
+        "Jenkins",
+        "GitHub Actions",
+        "Docker",
+        "Docker Compose",
+        "Kubernetes"
+      ]
+    },
+    {
+      "category": "Kubernetes & Observability",
+      "items": [
+        "Services",
+        "Ingress",
+        "Gateway API",
+        "RBAC",
+        "ConfigMaps",
+        "Secrets",
+        "Prometheus",
+        "Grafana"
+      ]
+    },
+    {
+      "category": "Data & Databases",
+      "items": [
+        "MySQL",
+        "SAP HANA",
+        "Database Design",
+        "SQL Query Optimization",
+        "Data Analysis",
+        "Data Visualization"
+      ]
+    },
+    {
+      "category": "SAP Technologies",
+      "items": [
+        "SAP ABAP",
+        "ABAP Cloud",
+        "RAP",
+        "CDS Views",
+        "OData Services",
+        "SAP Fiori",
+        "SAP S/4HANA",
+        "Business Process Integration"
+      ]
+    },
+    {
+      "category": "Software Engineering",
+      "items": [
+        "SDLC",
+        "Agile",
+        "Scrum",
+        "OOP",
+        "Data Structures",
+        "Algorithms",
+        "Testing",
+        "Debugging",
+        "Documentation"
+      ]
+    }
+  ],
+  "credentials": [
+    {
+      "id": "abap-cloud",
+      "title": "SAP Certified - Back-End Developer - ABAP Cloud",
+      "issued": "2026-06-04",
+      "expires": "2027-06-05",
+      "url": "https://www.credly.com/badges/bca646cb-764b-4c2d-8112-4a1bb452deff",
+      "kind": "Certification",
+      "desc": "ABAP fundamentals, RAP and clean core extensions.",
+      "pdf": "/credentials/abap-cloud.pdf",
+      "image": "/credentials/abap-cloud.webp"
+    },
+    {
+      "id": "fiori",
+      "title": "SAP Certified - SAP Fiori Application Developer",
+      "issued": "2026-06-19",
+      "expires": "2027-06-20",
+      "url": "https://www.credly.com/badges/d8c46ea6-2e73-45e1-bacd-2fd253910c84",
+      "kind": "Certification",
+      "desc": "Entry-level SAP Fiori frontend development.",
+      "pdf": "/credentials/fiori.pdf",
+      "image": "/credentials/fiori.webp"
+    },
+    {
+      "id": "integration",
+      "title": "SAP Certified Associate - Business Process Integration with SAP S/4HANA",
+      "issued": "2026-06-23",
+      "expires": "2027-06-24",
+      "url": "https://www.credly.com/badges/5fc389f8-f787-43c8-9aca-ae83cce2650e",
+      "kind": "Certification",
+      "desc": "End-to-end enterprise business processes.",
+      "pdf": "/credentials/integration.pdf",
+      "image": "/credentials/integration.webp"
+    },
+    {
+      "id": "btp",
+      "title": "SAP Certified - Positioning SAP Business Technology Platform as Part of SAP Business Suite",
+      "issued": "2026-06-29",
+      "expires": "2027-06-30",
+      "url": "https://www.credly.com/badges/3d1eef17-94ac-4f20-bfb5-1c6475f54ccf",
+      "kind": "Certification",
+      "desc": "Core SAP BTP knowledge.",
+      "pdf": "/credentials/btp.pdf",
+      "image": "/credentials/btp.webp"
+    },
+    {
+      "id": "rap",
+      "title": "Transactional Apps with the ABAP RESTful Application Programming Model (RAP)",
+      "issued": "2026-06-06",
+      "expires": "",
+      "url": "",
+      "kind": "Participation",
+      "desc": "Transactional application development with RAP.",
+      "pdf": "/credentials/rap.pdf",
+      "image": "/credentials/rap.webp"
+    },
+    {
+      "id": "basic",
+      "title": "Learning Basic ABAP Programming",
+      "issued": "2026-06-08",
+      "expires": "",
+      "url": "https://badger.learning.sap.com/verify/xylen-naled-ramut-dipis-vapat",
+      "kind": "Course completion",
+      "desc": "ABAP development, OOP, SQL and business objects.",
+      "pdf": "/credentials/basic.pdf",
+      "image": "/credentials/basic.webp"
+    },
+    {
+      "id": "deep",
+      "title": "Deepening Your ABAP Programming Knowledge",
+      "issued": "2026-06-09",
+      "expires": "",
+      "url": "https://badger.learning.sap.com/verify/xygyp-vusyb-gyfym-natyh-hyves",
+      "kind": "Course completion",
+      "desc": "Testing, internal tables, authorization and exceptions.",
+      "pdf": "/credentials/deep.pdf",
+      "image": "/credentials/deep.webp"
+    },
+    {
+      "id": "models",
+      "title": "Building Data Models with the ABAP Dictionary and ABAP Core Data Services",
+      "issued": "2026-06-09",
+      "expires": "",
+      "url": "https://badger.learning.sap.com/verify/xyduc-dikev-vakan-bucif-kodod",
+      "kind": "Course completion",
+      "desc": "ABAP Dictionary, CDS views, associations and code pushdown.",
+      "pdf": "/credentials/models.pdf",
+      "image": "/credentials/models.webp"
+    }
+  ],
+  "training": {
+    "label": "Structured DevOps training",
+    "title": "Cloud & delivery engineering",
+    "description": "Practiced Linux, AWS, shell scripting, Git, Ansible, Terraform, Jenkins, GitHub Actions, Docker and Kubernetes. Covered networking, RBAC, configuration, secrets and monitoring with Prometheus and Grafana."
+  },
+  "announcement": "",
+  "availability": "",
+  "posts": [
+    {
+      "id": "jwt",
+      "title": "JWT and role-based access",
+      "body": "A JWT can carry signed claims such as a user identifier and role. A backend must verify its signature and expiration and enforce authorization on every protected operation. Hiding a button in React is not an authorization check. In a project monitoring application, a student, supervisor and evaluator should have different permissions."
+    },
+    {
+      "id": "kmeans",
+      "title": "How K-means discovers clusters",
+      "body": "K-means alternates between assigning points to their nearest centroid and recalculating the mean of each cluster. Its objective is to reduce the sum of squared distances within clusters. Choosing K and scaling numerical features matter. Try the engineering lab to observe the effect of iterations."
+    },
+    {
+      "id": "rap",
+      "title": "A first look at SAP RAP",
+      "body": "The ABAP RESTful Application Programming Model organizes business objects, data models, behavior and service exposure. A CDS view entity describes data; behavior definitions govern operations. A service definition exposes selected entities, and a service binding connects them to a protocol such as OData. These are introductory learning notes, not official SAP documentation."
+    }
+  ]
+}
