@@ -213,7 +213,15 @@ test("Profile and project updates are validated and revision-checked. Export exc
   );
   const { settings, revision } = (await call(null, {}, path)).body;
   assert.equal(settings.announcement, "Legacy");
-  assert.equal(settings.projects.length, 3);
+  assert.equal(settings.profile.linkedin, "https://www.linkedin.com/in/abhinas-khadanga");
+  assert.equal(settings.projects.length, 10);
+  const sources = settings.projects.filter((p) => p.github).map((p) => p.github);
+  assert.deepEqual(
+    sources,
+    ["OPMES", "Vynk", "ML-LAB", "hr_attrition_Dashoard_Random_Forest", "SVM",
+      "hr_attrition_app", "react-login-portfolio", "TIC-TAC-TOC"]
+      .map((repo) => "https://github.com/Abhinaskhadanga/" + repo),
+  );
   for (const patch of [
     { avatar: "javascript:alert(1)" },
     { resume: "//example.org" },
