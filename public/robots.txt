@@ -1,2 +1,8 @@
+User-agent: LinkedInBot
+Allow: /$
+Allow: /?
+Allow: /portrait.webp$
+Disallow: /
+
 User-agent: *
 Disallow: /
