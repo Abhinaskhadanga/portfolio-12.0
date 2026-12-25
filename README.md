@@ -2,6 +2,19 @@
 
 Read [START-HERE.md](START-HERE.md) for Windows installation, password setup, publishing and deployment. This is the upgraded source of the supplied 11.1 archive. It keeps the portfolio, original media, interactive résumé and engineering features, achievement studio, parser, credential gallery, offline page, assistant and four appearance modes.
 
+## Production deployment
+
+[Live portfolio](https://abhinas-portfolio.abhinaskhadanga.workers.dev/) · [Deployed revision](https://abhinas-portfolio.abhinaskhadanga.workers.dev/version.json)
+
+Cloudflare Workers Builds watches `main` for production updates. Preview builds are disabled. The build runs tests, TypeScript checks and the production build with its release checks. The deployment uses the repository's pinned Wrangler version, the existing `portfolio-data` database and the `PORTFOLIO_ADMIN` secret stored in Cloudflare. Keep credentials out of Git. Review and apply database migrations separately.
+
+| Setting | Value |
+| --- | --- |
+| Worker | `abhinas-portfolio` |
+| Root | `/` |
+| Build | `npm run build:cloudflare` |
+| Deploy | `npm run deploy:cloudflare` |
+
 ## What changed
 
 - The original owner check depended on a private host and an email binding. A standalone deployment now has an owner password, revocable sessions and server checks on every private request. There is no public registration or client-side admin flag.
@@ -30,7 +43,7 @@ Read [START-HERE.md](START-HERE.md) for Windows installation, password setup, pu
 
 ## Security model
 
-The login page requests a public random salt. The browser uses Web Crypto PBKDF2-HMAC-SHA256 with 600,000 iterations and sends the derived login value over HTTPS. The server compares its SHA-256 digest with the server-only verifier using a timing-safe comparison. Treat the transmitted login value as sensitive as a password. Do not log request bodies. The interactive setup script stores only the salt and verifier. The production deploy uses Wrangler's secrets file support.
+The login page requests a public random salt. The browser uses Web Crypto PBKDF2-HMAC-SHA256 with 600,000 iterations and sends the derived login value over HTTPS. The server compares its SHA-256 digest with the server-only verifier using a timing-safe comparison. Treat the transmitted login value as sensitive as a password. Do not log request bodies. The interactive setup script stores only the salt and verifier. The manual setup uses Wrangler's secrets file support. Automated builds preserve the deployed secret.
 
 A successful sign-in generates an opaque, random 32-byte session token. D1 stores only a digest and expiry bound to the current verifier. The production cookie is host-only, Secure, HttpOnly and SameSite=Strict. The HTTP exception is restricted to loopback development. Mutations require same-origin JSON requests with a custom header. Admin responses use no-store. Service worker caching excludes admin and API routes. Local storage contains display preferences, an optional local visit count and a limited public offline summary. It grants no rights.
 

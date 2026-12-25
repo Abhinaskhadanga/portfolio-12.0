@@ -23,6 +23,10 @@ npm.cmd start
 
 ## 2. Publish to Cloudflare
 
+For the production portfolio, push reviewed changes to `main`. Cloudflare Workers Builds runs `npm run build:cloudflare` followed by `npm run deploy:cloudflare`. Check the [deployed commit](https://abhinas-portfolio.abhinaskhadanga.workers.dev/version.json) against the latest commit on GitHub. Apply new D1 migrations separately before deploying code that requires them. Keep the existing admin secret in Cloudflare.
+
+### Manual setup for a separate installation
+
 1. Review the public documents in the public folder, including the résumé, contact card, QR code, credential scans and PDFs. Anyone with the live URL can see public files. Edit or replace them before deployment if needed. Built-in files remain downloadable by path even after you remove a card from the page.
 2. Sign in and create one database from the project folder.
 
@@ -31,7 +35,7 @@ npm.cmd start
    npx.cmd wrangler d1 create portfolio-data --update-config=false
    ```
 
-3. Open the root **wrangler.json**. Replace only the placeholder database_id with the ID printed by the command. Keep the binding named DB. Use a unique Worker name in the top-level name field if you already have a Worker called abhinas-portfolio. Keep the database name aligned with the database you created. If you intend to reuse an existing 11.1 D1 database, read the upgrade notes in README.md before this step.
+3. Open the root **wrangler.json**. Replace the production database_id with the ID printed by the command. Keep the binding named DB. Use a unique Worker name in the top-level name field if you already have a Worker called abhinas-portfolio. Keep the database name aligned with the database you created. If you intend to reuse an existing 11.1 D1 database, read the upgrade notes in README.md before this step.
 4. Set a separate production password and deploy.
 
    ```powershell
@@ -42,7 +46,7 @@ npm.cmd start
 5. Confirm the target database and the pending migrations when prompted. The deploy script rebuilds the app, checks the output, applies the migrations and sends the production verifier as a Worker secret. Save the HTTPS URL printed by Wrangler.
 6. Visit the URL in a private browser window. Check that the portfolio is visible and that adding **/admin/achievements** sends you to the owner login. Sign in at **/admin** in your normal browser. Publish one change and reload the private window. Use **Log Out** and verify that reopening the editor asks for your password.
 
-For later code updates, run `npm.cmd run deploy` from the same folder. Ordinary portfolio edits need no redeployment. The app retains the original search-engine exclusion setting. Anyone with the address can read the site. The search-engine setting is independent of login protection.
+For later manual updates of a separate installation, run `npm.cmd run deploy` from the same folder. Ordinary portfolio edits need no redeployment. The app retains the original search-engine exclusion setting. Anyone with the address can read the site. The search-engine setting is independent of login protection.
 
 ## 3. Edit and export
 

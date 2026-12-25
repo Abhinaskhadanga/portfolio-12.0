@@ -7,7 +7,7 @@
   "d1_databases": [{
     "binding": "DB",
     "database_name": "portfolio-data",
-    "database_id": "00000000-0000-4000-8000-000000000000",
+    "database_id": "26f97f68-57ad-4fa7-8b42-ac524dd570f7",
     "migrations_dir": "drizzle"
   }]
 }
