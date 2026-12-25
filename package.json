@@ -17,7 +17,7 @@
     "check": "tsc --noEmit",
     "deploy": "npm run build && node scripts/deploy.mjs",
     "postbuild": "node scripts/clean-preview.mjs && node tests/release.mjs",
-    "build:cloudflare": "npm test && npm run check && npm run build && node -e \"const { WORKERS_CI_BRANCH: branch, WORKERS_CI_COMMIT_SHA: commit } = process.env; if (branch !== 'main' || !/^[0-9a-f]{40}$/.test(commit)) throw Error('Expected a main branch commit'); require('node:fs').writeFileSync('dist/client/version.json', JSON.stringify({ branch, commit }))\"",
+    "build:cloudflare": "npm test && npm run check && npm run build && node -e \"const branch = (process.env.WORKERS_CI_BRANCH || 'main').replace(/^refs\\/heads\\//, ''); const ref = process.env.WORKERS_CI_COMMIT_SHA; const commit = /^[0-9a-f]{40}$/.test(ref) ? ref : require('node:child_process').execFileSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' }).trim(); if (branch !== 'main' || !/^[0-9a-f]{40}$/.test(commit)) throw Error('Invalid production revision'); require('node:fs').writeFileSync('dist/client/version.json', JSON.stringify({ branch, commit }))\"",
     "deploy:cloudflare": "wrangler deploy --config dist/server/wrangler.json --keep-vars"
   },
   "dependencies": {

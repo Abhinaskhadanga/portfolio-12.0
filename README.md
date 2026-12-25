@@ -15,6 +15,16 @@ Cloudflare Workers Builds watches `main` for production updates. Preview builds 
 | Build | `npm run build:cloudflare` |
 | Deploy | `npm run deploy:cloudflare` |
 
+### Verify an automatic deployment
+
+After a push to `main`, open **Workers & Pages → abhinas-portfolio → Deployments** in Cloudflare. Check that the build succeeded, then compare the commit in [version.json](https://abhinas-portfolio.abhinaskhadanga.workers.dev/version.json) with the latest GitHub commit. To check the live revision in PowerShell, run the following command.
+
+```powershell
+(Invoke-RestMethod 'https://abhinas-portfolio.abhinaskhadanga.workers.dev/version.json').commit
+```
+
+The earlier site at `abhinas-portfolio.abhinaskhadanga631.workers.dev` has its own database and deployment history. Studio edits on one site stay on that site.
+
 ## What changed
 
 - The original owner check depended on a private host and an email binding. A standalone deployment now has an owner password, revocable sessions and server checks on every private request. There is no public registration or client-side admin flag.
