@@ -1,4 +1,4 @@
-const CACHE = "ak-portfolio-v12-offline-2";
+const CACHE = "ak-portfolio-v12-offline-3";
 const PUBLIC = [
   "/offline.js",
   "/fonts/type.css",
