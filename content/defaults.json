@@ -5,7 +5,7 @@
     "location": "Bhanjanagar, Odisha, India",
     "email": "abhinaskhadanga@gmail.com",
     "github": "https://github.com/Abhinaskhadanga",
-    "linkedin": "https://www.linkedin.com/in/abhinas2004",
+    "linkedin": "https://www.linkedin.com/in/abhinas-khadanga",
     "resume": "/Abhinas_Resume.pdf",
     "bio": "Computer Science engineering graduate with hands-on experience in SAP ABAP Cloud, full-stack development, data analytics, and DevOps. I build project monitoring, emergency response, and computer vision applications, with interests in software engineering, cloud, and product-focused technology.",
     "avatar": "/portrait.webp",
@@ -27,8 +27,8 @@
         "JWT",
         "REST APIs"
       ],
-      "github": "https://github.com/Abhinaskhadanga/opmes-projex",
-      "demo": "",
+      "github": "https://github.com/Abhinaskhadanga/OPMES",
+      "demo": "https://opmes.abhinaskhadanga631.workers.dev/",
       "goal": "Centralize academic project monitoring and evaluation.",
       "architecture": "React interface REST APIs Spring Boot services MySQL via JPA/Hibernate.",
       "features": [
@@ -54,6 +54,187 @@
         {
           "title": "MySQL",
           "detail": "JPA and Hibernate connect the application to persistent data."
+        }
+      ]
+    },
+    {
+      "id": "vynk",
+      "title": "Vynk Cloud",
+      "type": "Communication",
+      "description": "Vynk brings chat, voice calls and video calls to the web and Android. People can preview images and choose between smaller files and original quality.",
+      "tags": [
+        "WebRTC",
+        "Android",
+        "JavaScript",
+        "Cloudflare Workers"
+      ],
+      "github": "https://github.com/Abhinaskhadanga/Vynk",
+      "demo": "https://vynk.abhinas-apps.workers.dev/",
+      "goal": "Keep conversations going across devices and network changes.",
+      "architecture": "Chat → Calls → Updates.",
+      "features": [
+        "Share messages, links, images and files.",
+        "Renegotiate a call after a network change and adapt video to the connection.",
+        "Check for a signed Android release and prompt the user to install it."
+      ],
+      "focus": "Call recovery, media quality and Android updates.",
+      "steps": [
+        {
+          "title": "Chat",
+          "detail": "Share messages, links, images and files."
+        },
+        {
+          "title": "Calls",
+          "detail": "Renegotiate a call after a network change and adapt video to the connection."
+        },
+        {
+          "title": "Updates",
+          "detail": "Check for a signed Android release and prompt the user to install it."
+        }
+      ]
+    },
+    {
+      "id": "ml-lab",
+      "title": "ML Lab",
+      "type": "Machine Learning",
+      "description": "An interactive study workspace where learners can read a lesson, run Python in the browser and inspect the results in charts.",
+      "tags": [
+        "Python",
+        "Pyodide",
+        "JavaScript",
+        "Gemini"
+      ],
+      "github": "https://github.com/Abhinaskhadanga/ML-LAB",
+      "demo": "https://ml-lab.abhinaskhadanga631.workers.dev/",
+      "goal": "Let learners try machine learning without setting up a local Python environment.",
+      "architecture": "Lesson → Python → Review.",
+      "features": [
+        "Follow a topic from an explanation to a practice exercise.",
+        "Execute code locally with the bundled Pyodide runtime.",
+        "Explore the output in interactive charts and save study notes."
+      ],
+      "focus": "Running scientific Python packages in the browser.",
+      "steps": [
+        {
+          "title": "Lesson",
+          "detail": "Follow a topic from an explanation to a practice exercise."
+        },
+        {
+          "title": "Python",
+          "detail": "Execute code locally with the bundled Pyodide runtime."
+        },
+        {
+          "title": "Review",
+          "detail": "Explore the output in interactive charts and save study notes."
+        }
+      ]
+    },
+    {
+      "id": "peoplelens",
+      "title": "PeopleLens · HR Attrition Dashboard",
+      "type": "Data Analytics",
+      "description": "A Streamlit dashboard for exploring employee attrition patterns and inspecting random forest predictions. It reports model limitations alongside the results.",
+      "tags": [
+        "Python",
+        "Streamlit",
+        "Random Forest",
+        "scikit-learn",
+        "Plotly"
+      ],
+      "github": "https://github.com/Abhinaskhadanga/hr_attrition_Dashoard_Random_Forest",
+      "demo": "",
+      "goal": "Explore workforce trends and see which departures the model misses.",
+      "architecture": "Explore → Score → Review.",
+      "features": [
+        "Filter the HR dataset and compare attrition across groups.",
+        "Run a single example or validate and score a CSV batch.",
+        "Inspect model performance and download the scored rows."
+      ],
+      "focus": "Consistent preprocessing and transparent reporting of prediction errors.",
+      "steps": [
+        {
+          "title": "Explore",
+          "detail": "Filter the HR dataset and compare attrition across groups."
+        },
+        {
+          "title": "Score",
+          "detail": "Run a single example or validate and score a CSV batch."
+        },
+        {
+          "title": "Review",
+          "detail": "Inspect model performance and download the scored rows."
+        }
+      ]
+    },
+    {
+      "id": "svm",
+      "title": "Loan Approval Classification with SVM",
+      "type": "Machine Learning",
+      "description": "A notebook experiment comparing support vector classifier settings on historical loan approval data.",
+      "tags": [
+        "Python",
+        "Jupyter",
+        "scikit-learn",
+        "SVM"
+      ],
+      "github": "https://github.com/Abhinaskhadanga/SVM",
+      "demo": "",
+      "goal": "Study how model settings affect classification on held-out examples.",
+      "architecture": "Prepare → Tune → Evaluate.",
+      "features": [
+        "Split the data and transform numeric and categorical features.",
+        "Compare model parameters with GridSearchCV.",
+        "Measure test accuracy and save the fitted model and preprocessor."
+      ],
+      "focus": "Feature preprocessing and five-fold cross-validation.",
+      "steps": [
+        {
+          "title": "Prepare",
+          "detail": "Split the data and transform numeric and categorical features."
+        },
+        {
+          "title": "Tune",
+          "detail": "Compare model parameters with GridSearchCV."
+        },
+        {
+          "title": "Evaluate",
+          "detail": "Measure test accuracy and save the fitted model and preprocessor."
+        }
+      ]
+    },
+    {
+      "id": "gradient-boosting",
+      "title": "HR Attrition Predictor · Gradient Boosting",
+      "type": "Data Analytics",
+      "description": "A Streamlit experiment that shows how changing a probability threshold changes which examples a gradient boosting model flags.",
+      "tags": [
+        "Python",
+        "Streamlit",
+        "Gradient Boosting",
+        "Plotly"
+      ],
+      "github": "https://github.com/Abhinaskhadanga/hr_attrition_app",
+      "demo": "",
+      "goal": "Explore the tradeoff between missed departures and false alarms.",
+      "architecture": "Input → Threshold → Insights.",
+      "features": [
+        "Fill in one example or upload a CSV file.",
+        "Adjust the cutoff and compare it with the predicted probability.",
+        "Inspect the confusion matrix and export batch results."
+      ],
+      "focus": "Separating model probabilities from the threshold used to classify them.",
+      "steps": [
+        {
+          "title": "Input",
+          "detail": "Fill in one example or upload a CSV file."
+        },
+        {
+          "title": "Threshold",
+          "detail": "Adjust the cutoff and compare it with the predicted probability."
+        },
+        {
+          "title": "Insights",
+          "detail": "Inspect the confusion matrix and export batch results."
         }
       ]
     },
@@ -129,6 +310,76 @@
         {
           "title": "Attendance",
           "detail": "Record the attendance outcome."
+        }
+      ]
+    },
+    {
+      "id": "react-login",
+      "title": "React Login & Portfolio",
+      "type": "Web Development",
+      "description": "A front-end prototype that connects a sign-in form to a portfolio page using React Router.",
+      "tags": [
+        "React",
+        "React Router",
+        "CSS"
+      ],
+      "github": "https://github.com/Abhinaskhadanga/react-login-portfolio",
+      "demo": "",
+      "goal": "Practice form state and navigation in a single-page application.",
+      "architecture": "Form → Navigation → Portfolio.",
+      "features": [
+        "Keep the input values in React state.",
+        "Handle submission and navigate to the portfolio route.",
+        "Render the portfolio component at its own URL."
+      ],
+      "focus": "Client-side routing and controlled inputs. The form simulates sign-in.",
+      "steps": [
+        {
+          "title": "Form",
+          "detail": "Keep the input values in React state."
+        },
+        {
+          "title": "Navigation",
+          "detail": "Handle submission and navigate to the portfolio route."
+        },
+        {
+          "title": "Portfolio",
+          "detail": "Render the portfolio component at its own URL."
+        }
+      ]
+    },
+    {
+      "id": "tic-tac-toe",
+      "title": "Tic-Tac-Toe",
+      "type": "Web Development",
+      "description": "A two-player browser game that tracks turns and checks the board for a win or draw after each move.",
+      "tags": [
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "github": "https://github.com/Abhinaskhadanga/TIC-TAC-TOC",
+      "demo": "",
+      "goal": "Let two people play a quick match on one device.",
+      "architecture": "Move → Check → Replay.",
+      "features": [
+        "Alternate between X and O and lock occupied squares.",
+        "Check the eight winning lines and detect a draw.",
+        "Reset all nine squares for another match."
+      ],
+      "focus": "Keeping the board, turn counter and result in sync.",
+      "steps": [
+        {
+          "title": "Move",
+          "detail": "Alternate between X and O and lock occupied squares."
+        },
+        {
+          "title": "Check",
+          "detail": "Check the eight winning lines and detect a draw."
+        },
+        {
+          "title": "Replay",
+          "detail": "Reset all nine squares for another match."
         }
       ]
     }
