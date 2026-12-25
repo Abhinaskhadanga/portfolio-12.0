@@ -159,7 +159,7 @@ function PublicView() {
     );
     document.querySelectorAll(".reveal,.chapter>h2,.credential-grid").forEach((el) => io.observe(el));
     return () => io.disconnect();
-  }, [less]);
+  }, [less, filter, projects]);
   useEffect(() => {
     if (filter !== "All work" && !projects.some((p) => p.type === filter)) setFilter("All work");
     if (project) setProject(projects.find((p) => p.id === project.id) ?? null);
@@ -477,6 +477,17 @@ function PublicView() {
                   <Label>{p.type}</Label>
                   <h3>{p.title}</h3>
                   <p>{p.description}</p>
+                  {p.github && (
+                    <a
+                      className="link"
+                      href={p.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`View ${p.title} on GitHub`}
+                    >
+                      View on GitHub
+                    </a>
+                  )}
                   {p.demo && (
                     <a className="link" href={p.demo} target="_blank" rel="noopener noreferrer">
                       Open demo
