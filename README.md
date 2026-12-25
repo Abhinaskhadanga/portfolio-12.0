@@ -5,7 +5,7 @@ Read [START-HERE.md](START-HERE.md) for Windows installation, password setup, pu
 ## What changed
 
 - The original owner check depended on a private host and an email binding. A standalone deployment now has an owner password, revocable sessions and server checks on every private request. There is no public registration or client-side admin flag.
-- The previous profile, project stories, search, assistant responses and contact details had separate hard-coded values. The published snapshot now supplies the live components, search, digital twin, business card, QR code, local assistant and text résumé builder. The original signed documents and downloadable files remain unchanged.
+- The previous profile, project stories, search, assistant responses and contact details had separate hard-coded values. The published snapshot now supplies the live components, search, digital twin, business card, QR code, local assistant and text résumé builder. The résumé includes the updated LinkedIn link. The original certificate documents remain unchanged.
 - D1 persists the editable collections. A revision check prevents a stale tab from overwriting newer portfolio edits. Published achievement records remain separate from drafts. Empty achievement lists show links to actual portfolio counts until the first highlight is published.
 - Public endpoints accept reads only. The old appointment and visit POST route is closed. The optional service uses its own database. Contact, search, practice tools and lab inputs never change portfolio content.
 - Plus Jakarta Sans, Inter and JetBrains Mono load locally with swap and system fallbacks. The variable Latin font files and SIL licenses are in public/fonts. The layouts account for safe areas, browser bars, reduced motion, form zoom, wrapping and touch targets.
@@ -40,7 +40,7 @@ A person can change how a page looks in their own browser. They cannot publish t
 
 ## Existing data and backups
 
-The attached ZIP contained SQL schemas and source content. It contained no live D1 records. A new D1 database starts with the supplied profile, three projects, eight credentials, three blog posts and the other original bundled sections. It has no personal drafts or previous submissions.
+The attached ZIP contained SQL schemas and source content. It contained no live D1 records. A new D1 database starts with the supplied profile, ten projects, eight credentials, three blog posts and the other original bundled sections. It has no personal drafts or previous submissions.
 
 For a database you control, export a backup first. Use its real name in place of portfolio-data if different. Store the SQL privately, outside the repository.
 
