@@ -25,6 +25,12 @@ npm.cmd start
 
 For the production portfolio, push reviewed changes to `main`. Cloudflare Workers Builds runs `npm run build:cloudflare` followed by `npm run deploy:cloudflare`. Check the [deployed commit](https://abhinas-portfolio.abhinaskhadanga.workers.dev/version.json) against the latest commit on GitHub. Apply new D1 migrations separately before deploying code that requires them. Keep the existing admin secret in Cloudflare.
 
+### Check the GitHub-connected site
+
+1. Open the [live portfolio](https://abhinas-portfolio.abhinaskhadanga.workers.dev/) and check the project cards.
+2. Sign in to the [owner studio](https://abhinas-portfolio.abhinaskhadanga.workers.dev/admin) using the password for this installation. The earlier site has separate credentials and storage.
+3. After a push, check the build status and compare the commit IDs using [the deployment guide](README.md#verify-an-automatic-deployment). If a build fails, inspect its log and push a fix to `main`. The previous successful deployment stays available.
+
 ### Manual setup for a separate installation
 
 1. Review the public documents in the public folder, including the résumé, contact card, QR code, credential scans and PDFs. Anyone with the live URL can see public files. Edit or replace them before deployment if needed. Built-in files remain downloadable by path even after you remove a card from the page.
