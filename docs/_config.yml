@@ -1,0 +1,4 @@
+# This directory also holds project documentation. Publish only the portfolio entry point.
+exclude:
+  - archive
+  - VERIFICATION.md
