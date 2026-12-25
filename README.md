@@ -1,10 +1,14 @@
 # Abhinas Khadanga · Portfolio 12.0
 
+[Original Profile Dashboard](https://abhinas-portfolio.abhinaskhadanga.workers.dev/) · [Admin Dashboard](https://abhinas-portfolio.abhinaskhadanga.workers.dev/admin)
+
+The **Original Profile Dashboard** is open to everyone. Browse projects, credentials and achievements, or download the résumé. The **Admin Dashboard** requires the owner's password to edit the profile and publish achievements.
+
 Read [START-HERE.md](START-HERE.md) for Windows installation, password setup, publishing and deployment. This is the upgraded source of the supplied 11.1 archive. It keeps the portfolio, original media, interactive résumé and engineering features, achievement studio, parser, credential gallery, offline page, assistant and four appearance modes.
 
 ## Production deployment
 
-[Live portfolio](https://abhinas-portfolio.abhinaskhadanga.workers.dev/) · [Deployed revision](https://abhinas-portfolio.abhinaskhadanga.workers.dev/version.json)
+[Check the deployed revision](https://abhinas-portfolio.abhinaskhadanga.workers.dev/version.json)
 
 Cloudflare Workers Builds watches `main` for production updates. Preview builds are disabled. The build runs tests, TypeScript checks and the production build with its release checks. The deployment uses the repository's pinned Wrangler version, the existing `portfolio-data` database and the `PORTFOLIO_ADMIN` secret stored in Cloudflare. Keep credentials out of Git. Review and apply database migrations separately.
 
