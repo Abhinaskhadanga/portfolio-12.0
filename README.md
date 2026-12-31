@@ -1,10 +1,25 @@
-# Abhinas Khadanga · Portfolio 12.0
+# Abhinas Khadanga · Data science and machine learning
 
-[Original Profile Dashboard](https://abhinas-portfolio.abhinaskhadanga.workers.dev/) · [Admin Dashboard](https://abhinas-portfolio.abhinaskhadanga.workers.dev/admin)
+[Visit the portfolio](https://abhinas-portfolio.abhinaskhadanga.workers.dev/) · [Try ML Lab](https://ml-lab.abhinaskhadanga631.workers.dev/#models) · [GitHub profile](https://github.com/Abhinaskhadanga) · [Local setup](START-HERE.md)
 
-The **Original Profile Dashboard** is open to everyone. Browse projects, credentials and achievements, or download the résumé. The **Admin Dashboard** requires the owner's password to edit the profile and publish achievements.
+I build tools that help people compare models and inspect errors. This repository powers my public portfolio and the private publishing studio behind it. The site uses React, TypeScript, Cloudflare Workers and D1.
 
-Read [START-HERE.md](START-HERE.md) for Windows installation, password setup, publishing and deployment. This is the upgraded source of the supplied 11.1 archive. It keeps the portfolio, original media, interactive résumé and engineering features, achievement studio, parser, credential gallery, offline page, assistant and four appearance modes.
+## Selected work
+
+| Project | What to look for |
+| --- | --- |
+| [ML Lab](https://github.com/Abhinaskhadanga/ML-LAB) | Change a straight line to a curve and compare regression errors on the same five test inputs. |
+| [PeopleLens](https://github.com/Abhinaskhadanga/hr_attrition_Dashoard_Random_Forest) | See how a random forest can score 87.41% accuracy while detecting only three of 39 departures. |
+| [Support vector machines](https://github.com/Abhinaskhadanga/SVM) | Run a scikit-learn pipeline with preprocessing inside each cross-validation fold. |
+| [Gradient boosting](https://github.com/Abhinaskhadanga/hr_attrition_app) | Adjust the classification threshold and inspect the change in precision and recall. |
+| [Projex](https://github.com/Abhinaskhadanga/OPMES) | Trace a student submission through review and certification in React, Spring Boot and MySQL. |
+| [Vynk](https://github.com/Abhinaskhadanga/Vynk) | Follow a WebRTC call and compare measured browser performance across two releases. |
+
+## How the portfolio works
+
+The [homepage](app/page.tsx) loads the public snapshot for the first render. The [React feed](components/Entries.tsx) refreshes published content when a visitor returns to the tab. The [Worker](worker/api.mjs) separates public reads from owner edits, and [revision checks](worker/content.mjs) protect changes when two editing sessions overlap.
+
+Run the project with [the Windows or terminal setup guide](START-HERE.md). Use the [owner dashboard](https://abhinas-portfolio.abhinaskhadanga.workers.dev/admin) for content already saved in D1. The repository defaults seed new installations and supply missing collections.
 
 ## Production deployment
 
