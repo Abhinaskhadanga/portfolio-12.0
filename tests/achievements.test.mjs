@@ -215,13 +215,19 @@ test("Profile and project updates are validated and revision-checked. Export exc
   assert.equal(settings.announcement, "Legacy");
   assert.equal(settings.profile.linkedin, "https://www.linkedin.com/in/abhinas-khadanga");
   assert.equal(settings.projects.length, 10);
-  const sources = settings.projects.filter((p) => p.github).map((p) => p.github);
-  assert.deepEqual(
-    sources,
-    ["OPMES", "Vynk", "ML-LAB", "hr_attrition_Dashoard_Random_Forest", "SVM",
-      "hr_attrition_app", "react-login-portfolio", "TIC-TAC-TOC"]
-      .map((repo) => "https://github.com/Abhinaskhadanga/" + repo),
-  );
+  // Check the published order and the repository belonging to each project independently.
+  const defaults = JSON.parse(readFileSync("content/defaults.json", "utf8"));
+  assert.deepEqual(settings.projects.map((p) => p.id), defaults.projects.map((p) => p.id));
+  const repos = new Map([
+    ["ml-lab", "ML-LAB"], ["peoplelens", "hr_attrition_Dashoard_Random_Forest"],
+    ["svm", "SVM"], ["gradient-boosting", "hr_attrition_app"], ["layout", "OPMES"],
+    ["vynk", "Vynk"], ["react-login", "react-login-portfolio"], ["tic-tac-toe", "TIC-TAC-TOC"],
+  ]);
+  assert.equal(settings.projects.filter((p) => p.github).length, repos.size);
+  for (const [id, repo] of repos) {
+    const project = settings.projects.find((p) => p.id === id);
+    assert.equal(project?.github, "https://github.com/Abhinaskhadanga/" + repo);
+  }
   for (const patch of [
     { avatar: "javascript:alert(1)" },
     { resume: "//example.org" },
