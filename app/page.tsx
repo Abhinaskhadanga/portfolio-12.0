@@ -7,11 +7,13 @@ import type { Snapshot } from "@/components/Entries";
 export const dynamic = "force-dynamic";
 const publicHome = "https://abhinas-portfolio.abhinaskhadanga.workers.dev/";
 export const metadata: Metadata = {
+  title: "Abhinas Khadanga | Data Scientist & Machine Learning Engineer",
+  description: "Compare regression models in ML Lab, examine classification errors in PeopleLens and explore full-stack projects built with React and Spring Boot.",
   openGraph: {
     type: "website",
     url: publicHome,
-    title: "Abhinas Khadanga | Professional Portfolio",
-    description: "Explore Abhinas Khadanga’s projects, experience and achievements.",
+    title: "Abhinas Khadanga | Data Scientist & Machine Learning Engineer",
+    description: "Compare regression models in ML Lab, examine classification errors in PeopleLens and explore full-stack projects built with React and Spring Boot.",
     images: [
       { url: publicHome + "portrait.webp", width: 720, height: 930, alt: "Abhinas Khadanga" },
     ],
