@@ -1,20 +1,165 @@
 {
   "profile": {
     "name": "Abhinas Khadanga",
-    "role": "Software Engineer • Full-Stack Developer • DevOps & SAP ABAP Cloud",
+    "role": "Data Scientist • Machine Learning Engineer • Full-Stack Developer",
     "location": "Bhanjanagar, Odisha, India",
     "email": "abhinaskhadanga@gmail.com",
     "github": "https://github.com/Abhinaskhadanga",
     "linkedin": "https://www.linkedin.com/in/abhinas-khadanga",
     "resume": "/Abhinas_Resume.pdf",
-    "bio": "Computer Science engineering graduate with hands-on experience in SAP ABAP Cloud, full-stack development, data analytics, and DevOps. I build project monitoring, emergency response, and computer vision applications, with interests in software engineering, cloud, and product-focused technology.",
+    "bio": "I build interactive tools for comparing models, exploring data and tracing prediction errors. I use Python, SQL and scikit-learn for analysis, then build interfaces with Streamlit and React.",
     "avatar": "/portrait.webp",
     "phone": "",
-    "tagline": "Software engineer. Full-stack developer.\nBuilding with cloud, data and enterprise technology.",
-    "about": "I am based in Bhanjanagar, Odisha, India. My engineering interests span secure full-stack applications, enterprise SAP development, infrastructure automation and data-driven solutions. My academic projects include OPMES, ResQNet and facial recognition attendance. Through internships at DRDO ITR and IBM SkillBuild, I gained practical exposure to computer vision and analytics.\n\nI am interested in software engineering, cloud, DevOps and product-focused roles. Languages: English, Hindi and Odia.",
-    "contact": "Open to conversations about software engineering, DevOps, SAP and product-focused technology."
+    "tagline": "Data Scientist & Machine Learning Engineer\nFull-Stack Developer",
+    "about": "In ML Lab, you can change the shape of a dataset and see which regression model fits best. In PeopleLens, you can examine why a classifier with 87% accuracy missed 36 of 39 departures.\n\nI studied Computer Science and Engineering and gained experience in computer vision and data analytics through internships at DRDO ITR and IBM SkillBuild. My full-stack work includes an academic project review system and a messaging app for Android and the web.\n\nI speak English, Hindi and Odia.",
+    "contact": "I welcome conversations about data science, machine learning engineering and full-stack development."
   },
   "projects": [
+    {
+      "id": "ml-lab",
+      "title": "ML Lab",
+      "type": "Machine Learning",
+      "description": "Change the data pattern, fit three regression models and trace their errors on five held-out points. Run Python exercises directly in the browser.",
+      "tags": [
+        "Python",
+        "Pyodide",
+        "JavaScript",
+        "Gemini"
+      ],
+      "github": "https://github.com/Abhinaskhadanga/ML-LAB",
+      "demo": "https://ml-lab.abhinaskhadanga631.workers.dev/",
+      "goal": "Let learners try machine learning without setting up a local Python environment.",
+      "architecture": "Lesson → Python → Review.",
+      "features": [
+        "Follow a topic from an explanation to a practice exercise.",
+        "Execute code locally with the bundled Pyodide runtime.",
+        "Explore the output in interactive charts and save study notes."
+      ],
+      "focus": "Mean absolute error, model comparison and in-browser Python with Pyodide.",
+      "steps": [
+        {
+          "title": "Lesson",
+          "detail": "Follow a topic from an explanation to a practice exercise."
+        },
+        {
+          "title": "Python",
+          "detail": "Execute code locally with the bundled Pyodide runtime."
+        },
+        {
+          "title": "Review",
+          "detail": "Explore the output in interactive charts and save study notes."
+        }
+      ]
+    },
+    {
+      "id": "peoplelens",
+      "title": "PeopleLens · HR Attrition Dashboard",
+      "type": "Data Analytics",
+      "description": "Explore 1,470 records in a Streamlit dashboard. The random forest correctly classified 257 of 294 test records but detected only 3 of 39 departures.",
+      "tags": [
+        "Python",
+        "Streamlit",
+        "Random Forest",
+        "scikit-learn",
+        "Plotly"
+      ],
+      "github": "https://github.com/Abhinaskhadanga/hr_attrition_Dashoard_Random_Forest",
+      "demo": "",
+      "goal": "Explore workforce trends and see which departures the model misses.",
+      "architecture": "Explore → Score → Review.",
+      "features": [
+        "Filter the HR dataset and compare attrition across groups.",
+        "Run a single example or validate and score a CSV batch.",
+        "Inspect model performance and download the scored rows."
+      ],
+      "focus": "Class imbalance, precision and recall. This is an educational analysis only.",
+      "steps": [
+        {
+          "title": "Explore",
+          "detail": "Filter the HR dataset and compare attrition across groups."
+        },
+        {
+          "title": "Score",
+          "detail": "Run a single example or validate and score a CSV batch."
+        },
+        {
+          "title": "Review",
+          "detail": "Inspect model performance and download the scored rows."
+        }
+      ]
+    },
+    {
+      "id": "svm",
+      "title": "Loan Approval Classification with SVM",
+      "type": "Machine Learning",
+      "description": "Compare linear and RBF support vector machines on 614 historical applications. A fresh pipeline classified 97 of 123 test examples correctly, versus 80 for the majority baseline.",
+      "tags": [
+        "Python",
+        "scikit-learn",
+        "SVM",
+        "GridSearchCV"
+      ],
+      "github": "https://github.com/Abhinaskhadanga/SVM",
+      "demo": "",
+      "goal": "Evaluate historical approval labels in an educational experiment.",
+      "architecture": "Prepare → Tune → Evaluate.",
+      "features": [
+        "Reserve 123 rows for testing and exclude the loan identifier.",
+        "Fit preprocessing within each fold and compare 12 SVM parameter settings.",
+        "Report macro F1 and compare test accuracy with the majority baseline."
+      ],
+      "focus": "Fold-specific preprocessing, five-fold cross-validation and macro F1.",
+      "steps": [
+        {
+          "title": "Prepare",
+          "detail": "Reserve 123 rows for testing and exclude the loan identifier."
+        },
+        {
+          "title": "Tune",
+          "detail": "Fit preprocessing within each fold and compare 12 SVM parameter settings."
+        },
+        {
+          "title": "Evaluate",
+          "detail": "Report macro F1 and compare test accuracy with the majority baseline."
+        }
+      ]
+    },
+    {
+      "id": "gradient-boosting",
+      "title": "HR Attrition Predictor · Gradient Boosting",
+      "type": "Data Analytics",
+      "description": "Move the decision threshold and inspect the confusion matrix. The notebook reports nine detected departures and six false alarms across 294 test records.",
+      "tags": [
+        "Python",
+        "Streamlit",
+        "Gradient Boosting",
+        "Plotly"
+      ],
+      "github": "https://github.com/Abhinaskhadanga/hr_attrition_app",
+      "demo": "",
+      "goal": "Explore the tradeoff between missed departures and false alarms.",
+      "architecture": "Input → Threshold → Insights.",
+      "features": [
+        "Fill in one example or upload a CSV file.",
+        "Adjust the cutoff and compare it with the predicted probability.",
+        "Inspect the confusion matrix and export batch results."
+      ],
+      "focus": "Precision, recall and the effect of the decision threshold in an exploratory study.",
+      "steps": [
+        {
+          "title": "Input",
+          "detail": "Fill in one example or upload a CSV file."
+        },
+        {
+          "title": "Threshold",
+          "detail": "Adjust the cutoff and compare it with the predicted probability."
+        },
+        {
+          "title": "Insights",
+          "detail": "Inspect the confusion matrix and export batch results."
+        }
+      ]
+    },
     {
       "id": "layout",
       "title": "Online Project Monitoring and Evaluation System (OPMES)",
@@ -94,147 +239,40 @@
       ]
     },
     {
-      "id": "ml-lab",
-      "title": "ML Lab",
-      "type": "Machine Learning",
-      "description": "An interactive study workspace where learners can read a lesson, run Python in the browser and inspect the results in charts.",
+      "id": "scan",
+      "title": "Face Recognition Attendance System",
+      "type": "Computer Vision · Automation",
+      "description": "Developed an automated attendance system using facial recognition, image preprocessing, and identity verification to streamline attendance tracking.",
       "tags": [
         "Python",
-        "Pyodide",
-        "JavaScript",
-        "Gemini"
+        "OpenCV"
       ],
-      "github": "https://github.com/Abhinaskhadanga/ML-LAB",
-      "demo": "https://ml-lab.abhinaskhadanga631.workers.dev/",
-      "goal": "Let learners try machine learning without setting up a local Python environment.",
-      "architecture": "Lesson → Python → Review.",
-      "features": [
-        "Follow a topic from an explanation to a practice exercise.",
-        "Execute code locally with the bundled Pyodide runtime.",
-        "Explore the output in interactive charts and save study notes."
-      ],
-      "focus": "Running scientific Python packages in the browser.",
-      "steps": [
-        {
-          "title": "Lesson",
-          "detail": "Follow a topic from an explanation to a practice exercise."
-        },
-        {
-          "title": "Python",
-          "detail": "Execute code locally with the bundled Pyodide runtime."
-        },
-        {
-          "title": "Review",
-          "detail": "Explore the output in interactive charts and save study notes."
-        }
-      ]
-    },
-    {
-      "id": "peoplelens",
-      "title": "PeopleLens · HR Attrition Dashboard",
-      "type": "Data Analytics",
-      "description": "A Streamlit dashboard for exploring employee attrition patterns and inspecting random forest predictions. It reports model limitations alongside the results.",
-      "tags": [
-        "Python",
-        "Streamlit",
-        "Random Forest",
-        "scikit-learn",
-        "Plotly"
-      ],
-      "github": "https://github.com/Abhinaskhadanga/hr_attrition_Dashoard_Random_Forest",
+      "github": "",
       "demo": "",
-      "goal": "Explore workforce trends and see which departures the model misses.",
-      "architecture": "Explore → Score → Review.",
+      "goal": "Automate attendance tracking through identity verification.",
+      "architecture": "Camera input image preprocessing facial recognition attendance records.",
       "features": [
-        "Filter the HR dataset and compare attrition across groups.",
-        "Run a single example or validate and score a CSV batch.",
-        "Inspect model performance and download the scored rows."
+        "Image capture and preprocessing.",
+        "Facial recognition and identity verification.",
+        "Automated attendance tracking."
       ],
-      "focus": "Consistent preprocessing and transparent reporting of prediction errors.",
+      "focus": "Applying computer vision to a practical automation problem.",
       "steps": [
         {
-          "title": "Explore",
-          "detail": "Filter the HR dataset and compare attrition across groups."
+          "title": "Camera",
+          "detail": "Capture an image for identity recognition."
         },
         {
-          "title": "Score",
-          "detail": "Run a single example or validate and score a CSV batch."
+          "title": "OpenCV",
+          "detail": "Preprocess the image for recognition."
         },
         {
-          "title": "Review",
-          "detail": "Inspect model performance and download the scored rows."
-        }
-      ]
-    },
-    {
-      "id": "svm",
-      "title": "Loan Approval Classification with SVM",
-      "type": "Machine Learning",
-      "description": "A notebook experiment comparing support vector classifier settings on historical loan approval data.",
-      "tags": [
-        "Python",
-        "Jupyter",
-        "scikit-learn",
-        "SVM"
-      ],
-      "github": "https://github.com/Abhinaskhadanga/SVM",
-      "demo": "",
-      "goal": "Study how model settings affect classification on held-out examples.",
-      "architecture": "Prepare → Tune → Evaluate.",
-      "features": [
-        "Split the data and transform numeric and categorical features.",
-        "Compare model parameters with GridSearchCV.",
-        "Measure test accuracy and save the fitted model and preprocessor."
-      ],
-      "focus": "Feature preprocessing and five-fold cross-validation.",
-      "steps": [
-        {
-          "title": "Prepare",
-          "detail": "Split the data and transform numeric and categorical features."
+          "title": "Identity check",
+          "detail": "Compare facial information against known identities."
         },
         {
-          "title": "Tune",
-          "detail": "Compare model parameters with GridSearchCV."
-        },
-        {
-          "title": "Evaluate",
-          "detail": "Measure test accuracy and save the fitted model and preprocessor."
-        }
-      ]
-    },
-    {
-      "id": "gradient-boosting",
-      "title": "HR Attrition Predictor · Gradient Boosting",
-      "type": "Data Analytics",
-      "description": "A Streamlit experiment that shows how changing a probability threshold changes which examples a gradient boosting model flags.",
-      "tags": [
-        "Python",
-        "Streamlit",
-        "Gradient Boosting",
-        "Plotly"
-      ],
-      "github": "https://github.com/Abhinaskhadanga/hr_attrition_app",
-      "demo": "",
-      "goal": "Explore the tradeoff between missed departures and false alarms.",
-      "architecture": "Input → Threshold → Insights.",
-      "features": [
-        "Fill in one example or upload a CSV file.",
-        "Adjust the cutoff and compare it with the predicted probability.",
-        "Inspect the confusion matrix and export batch results."
-      ],
-      "focus": "Separating model probabilities from the threshold used to classify them.",
-      "steps": [
-        {
-          "title": "Input",
-          "detail": "Fill in one example or upload a CSV file."
-        },
-        {
-          "title": "Threshold",
-          "detail": "Adjust the cutoff and compare it with the predicted probability."
-        },
-        {
-          "title": "Insights",
-          "detail": "Inspect the confusion matrix and export batch results."
+          "title": "Attendance",
+          "detail": "Record the attendance outcome."
         }
       ]
     },
@@ -272,44 +310,6 @@
         {
           "title": "Alert dashboard",
           "detail": "The interface presents emergency data for monitoring."
-        }
-      ]
-    },
-    {
-      "id": "scan",
-      "title": "Face Recognition Attendance System",
-      "type": "Computer Vision · Automation",
-      "description": "Developed an automated attendance system using facial recognition, image preprocessing, and identity verification to streamline attendance tracking.",
-      "tags": [
-        "Python",
-        "OpenCV"
-      ],
-      "github": "",
-      "demo": "",
-      "goal": "Automate attendance tracking through identity verification.",
-      "architecture": "Camera input image preprocessing facial recognition attendance records.",
-      "features": [
-        "Image capture and preprocessing.",
-        "Facial recognition and identity verification.",
-        "Automated attendance tracking."
-      ],
-      "focus": "Applying computer vision to a practical automation problem.",
-      "steps": [
-        {
-          "title": "Camera",
-          "detail": "Capture an image for identity recognition."
-        },
-        {
-          "title": "OpenCV",
-          "detail": "Preprocess the image for recognition."
-        },
-        {
-          "title": "Identity check",
-          "detail": "Compare facial information against known identities."
-        },
-        {
-          "title": "Attendance",
-          "detail": "Record the attendance outcome."
         }
       ]
     },
@@ -425,6 +425,18 @@
     }
   ],
   "skills": [
+    {
+      "category": "Data Science & Machine Learning",
+      "items": [
+        "scikit-learn",
+        "pandas",
+        "NumPy",
+        "Streamlit",
+        "Plotly",
+        "Cross-validation",
+        "Model evaluation"
+      ]
+    },
     {
       "category": "Programming & Query Languages",
       "items": [
