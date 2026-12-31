@@ -1,5 +1,12 @@
 // Short explanations shown when a skill or skill category is clicked.
 export const skillDetails: Record<string, string> = {
+  "scikit-learn": "Fit preprocessing and estimators in one pipeline to keep validation data separate.",
+  "pandas": "Inspect missing values, clean columns and summarize tabular data.",
+  "NumPy": "Work with arrays and vectorized numerical calculations.",
+  "Streamlit": "Build interactive dashboards and test them with simulated inputs.",
+  "Plotly": "Visualize distributions, prediction errors and confusion matrices.",
+  "Cross-validation": "Estimate performance on multiple validation folds before testing the selected model.",
+  "Model evaluation": "Compare accuracy with a baseline and count false positives and missed cases.",
   "Python": "Automation, data analysis, machine learning and computer vision.",
   "SQL": "Querying relational data with joins, aggregations and window functions.",
   "Java": "Object-oriented backend development and application logic.",
@@ -57,6 +64,7 @@ export const skillDetails: Record<string, string> = {
   "Documentation": "Communicating setup, architecture and implementation."
 };
 export const categoryDetails: Record<string, string> = {
+  "Data Science & Machine Learning": "From cleaning data and fitting models to measuring errors and explaining results.",
   "Programming & Query Languages": "Languages for applications, automation, problem solving and database queries.",
   "Frontend": "Building responsive, accessible and interactive user interfaces.",
   "Backend & APIs": "Server-side logic, integrations and secure authentication.",

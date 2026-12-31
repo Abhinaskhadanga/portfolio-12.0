@@ -132,7 +132,7 @@ export function PortfolioTools() {
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search projects, SAP, Python, résumé…"
+            placeholder="Search projects, Python, SQL, résumé…"
             aria-label="Search portfolio content"
           />
           <div className="v9-results" aria-label="Search results">
@@ -182,19 +182,14 @@ export function RecruiterOverview() {
     settings: { profile, projects, experience, education, credentials },
   } = useFeed();
   const certificationCount = credentials.filter((c) => c.kind === "Certification").length;
-  const featured = projects.find((p) => p.id === "layout") ?? projects[0];
-  const path =
-    selected === 0
-      ? {
-          ...recruiterPaths[0],
-          href: featured ? "#project-" + featured.id : "#skills",
-          evidence:
-            featured?.id === "layout" && featured.title.includes("OPMES")
-              ? recruiterPaths[0].evidence
-              : featured?.title || "Explore the toolkit.",
-        }
-      : recruiterPaths[selected];
-  if (!path) return null;
+  const selectedPath = recruiterPaths[selected];
+  if (!selectedPath) return null;
+  const missingProject =
+    selectedPath.href.startsWith("#project-") &&
+    !projects.some((p) => "#project-" + p.id === selectedPath.href);
+  const path = missingProject
+    ? { ...selectedPath, href: "#skills", evidence: "Explore the relevant tools and methods." }
+    : selectedPath;
   return (
     <aside className="v9-recruiter" aria-label="Recruiter overview">
       <div className="v9-topline">

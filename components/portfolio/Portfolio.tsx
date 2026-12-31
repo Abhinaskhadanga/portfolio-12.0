@@ -43,14 +43,14 @@ const navigation = [
   ["contact", "Contact"],
 ];
 const pillars = [
-  ["Build", "Full-stack systems with secure APIs and thoughtful interfaces."],
-  ["Automate", "Repeatable delivery through cloud, containers and CI/CD."],
-  ["Understand", "Data analysis, computer vision and enterprise business processes."],
+  ["Analyze", "Use Python and SQL to explore data and test assumptions."],
+  ["Evaluate", "Compare models with baselines and inspect individual errors."],
+  ["Build", "Turn experiments into dashboards and full-stack applications."],
 ];
 const disciplines: [string, string[]][] = [
-  ["Engineering", ["Understand requirements", "Design and implement", "Test and refine"]],
-  ["DevOps", ["Define infrastructure", "Automate delivery", "Monitor and improve"]],
-  ["Data & SAP", ["Model the problem", "Develop the solution", "Validate results"]],
+  ["Data science", ["Define the question", "Inspect the data", "Compare with a baseline"]],
+  ["ML engineering", ["Build the pipeline", "Validate the model", "Test the application"]],
+  ["Full-stack", ["Design the API", "Build the interface", "Verify the workflow"]],
 ];
 function Label({ children }: { children: React.ReactNode }) {
   return <p className="label">{children}</p>;
@@ -83,8 +83,8 @@ function PublicView() {
   const certificationCount = credentials.filter((c) => c.kind === "Certification").length;
   const cgpa = education[0]?.result.match(/(\d+(?:\.\d+)?)\s*\/\s*10/)?.[1];
   useEffect(() => {
-    document.title = profile.name + " — Engineering with purpose";
-  }, [profile.name]);
+    document.title = profile.name + " | " + profile.role;
+  }, [profile.name, profile.role]);
 
   const [less, setLess] = useState(false),
     [pillar, setPillar] = useState(0),
@@ -318,7 +318,7 @@ function PublicView() {
             </div>
             <div className="reveal">
               <h2>
-                Technology is the starting point. <i>People are the point.</i>
+                How well does a model <i>really work?</i>
               </h2>
               <p>{profile.bio}</p>
               {profile.about
@@ -451,9 +451,9 @@ function PublicView() {
         <section id="projects" className="chapter">
           <Label>04 / Selected work</Label>
           <h2 className="reveal">
-            Ideas are a start.
+            Machine learning
             <br />
-            <i>This is the work.</i>
+            <i>and full-stack projects.</i>
           </h2>
           <div className="tabs">
             {[...new Set(["All work", ...projects.map((p) => p.type)])].map((f) => (

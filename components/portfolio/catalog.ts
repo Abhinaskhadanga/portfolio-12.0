@@ -1,6 +1,12 @@
 // Fixed navigation categories. All editable records come from the published feed.
 export const recruiterPaths = [
   {
+    name: "Data science & ML",
+    skills: ["Python", "SQL", "scikit-learn", "Streamlit"],
+    evidence: "ML Lab compares regression models on the same held-out points. PeopleLens explores the cost of missed predictions.",
+    href: "#project-ml-lab",
+  },
+  {
     name: "Full-stack",
     skills: ["React.js", "Spring Boot", "JWT", "MySQL"],
     evidence: "OPMES — secure project monitoring and evaluation.",
